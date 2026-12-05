@@ -98,11 +98,11 @@
 ## 📝 最近动态
 
 <!--RECENT_ACTIVITY:start-->
-1. ⭐ Starred [cstyoucan/huawei-grow-center-skill](https://github.com/cstyoucan/huawei-grow-center-skill)<br>
-2. ⭐ Starred [poisonhs/HGhub-Plugin](https://github.com/poisonhs/HGhub-Plugin)<br>
-3. ⭐ Starred [Sxuan-Coder/open-apex-drama](https://github.com/Sxuan-Coder/open-apex-drama)<br>
-4. ⭐ Starred [margbug01/MyDouyin](https://github.com/margbug01/MyDouyin)<br>
-5. ⭐ Starred [beilunyang/openhongguo](https://github.com/beilunyang/openhongguo)<br>
+1. ⭐ Starred [WizisCool/oh-my-cpa](https://github.com/WizisCool/oh-my-cpa)<br>
+2. ⭐ Starred [cstyoucan/huawei-grow-center-skill](https://github.com/cstyoucan/huawei-grow-center-skill)<br>
+3. ⭐ Starred [poisonhs/HGhub-Plugin](https://github.com/poisonhs/HGhub-Plugin)<br>
+4. ⭐ Starred [Sxuan-Coder/open-apex-drama](https://github.com/Sxuan-Coder/open-apex-drama)<br>
+5. ⭐ Starred [margbug01/MyDouyin](https://github.com/margbug01/MyDouyin)<br>
 <!--RECENT_ACTIVITY:end-->
 
 ## 📫 联系方式
