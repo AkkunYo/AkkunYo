@@ -98,11 +98,11 @@
 ## 📝 最近动态
 
 <!--RECENT_ACTIVITY:start-->
-1. ⭐ Starred [WizisCool/oh-my-cpa](https://github.com/WizisCool/oh-my-cpa)<br>
-2. ⭐ Starred [cstyoucan/huawei-grow-center-skill](https://github.com/cstyoucan/huawei-grow-center-skill)<br>
-3. ⭐ Starred [poisonhs/HGhub-Plugin](https://github.com/poisonhs/HGhub-Plugin)<br>
-4. ⭐ Starred [Sxuan-Coder/open-apex-drama](https://github.com/Sxuan-Coder/open-apex-drama)<br>
-5. ⭐ Starred [margbug01/MyDouyin](https://github.com/margbug01/MyDouyin)<br>
+1. ✌️ Released [v0.2.2](https://github.com/AkkunYo/xingchi4newapi/releases/tag/v0.2.2) in [AkkunYo/xingchi4newapi](https://github.com/AkkunYo/xingchi4newapi)<br>
+2. ✌️ Released [星驰 New API 插件 v0.2.1 · Codex 渠道自动压缩](https://github.com/AkkunYo/xingchi4newapi/releases/tag/v0.2.1) in [AkkunYo/xingchi4newapi](https://github.com/AkkunYo/xingchi4newapi)<br>
+3. ✌️ Released [星驰 New API 插件 v0.2.0 · 自动压缩](https://github.com/AkkunYo/xingchi4newapi/releases/tag/v0.2.0) in [AkkunYo/xingchi4newapi](https://github.com/AkkunYo/xingchi4newapi)<br>
+4. ✌️ Released [星驰 New API 插件 v0.1.0](https://github.com/AkkunYo/xingchi4newapi/releases/tag/v0.1.0) in [AkkunYo/xingchi4newapi](https://github.com/AkkunYo/xingchi4newapi)<br>
+5. ✌️ Released [星驰 CPA 插件 v0.1.0](https://github.com/AkkunYo/xingchi4cpa-plugin/releases/tag/v0.1.0) in [AkkunYo/xingchi4cpa-plugin](https://github.com/AkkunYo/xingchi4cpa-plugin)<br>
 <!--RECENT_ACTIVITY:end-->
 
 ## 📫 联系方式
