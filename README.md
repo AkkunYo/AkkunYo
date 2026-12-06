@@ -98,11 +98,11 @@
 ## 📝 最近动态
 
 <!--RECENT_ACTIVITY:start-->
-1. ✌️ Released [v0.2.2](https://github.com/AkkunYo/xingchi4newapi/releases/tag/v0.2.2) in [AkkunYo/xingchi4newapi](https://github.com/AkkunYo/xingchi4newapi)<br>
-2. ✌️ Released [星驰 New API 插件 v0.2.1 · Codex 渠道自动压缩](https://github.com/AkkunYo/xingchi4newapi/releases/tag/v0.2.1) in [AkkunYo/xingchi4newapi](https://github.com/AkkunYo/xingchi4newapi)<br>
-3. ✌️ Released [星驰 New API 插件 v0.2.0 · 自动压缩](https://github.com/AkkunYo/xingchi4newapi/releases/tag/v0.2.0) in [AkkunYo/xingchi4newapi](https://github.com/AkkunYo/xingchi4newapi)<br>
-4. ✌️ Released [星驰 New API 插件 v0.1.0](https://github.com/AkkunYo/xingchi4newapi/releases/tag/v0.1.0) in [AkkunYo/xingchi4newapi](https://github.com/AkkunYo/xingchi4newapi)<br>
-5. ✌️ Released [星驰 CPA 插件 v0.1.0](https://github.com/AkkunYo/xingchi4cpa-plugin/releases/tag/v0.1.0) in [AkkunYo/xingchi4cpa-plugin](https://github.com/AkkunYo/xingchi4cpa-plugin)<br>
+1. ✌️ Released [自动压缩 v0.4.1](https://github.com/AkkunYo/newapi-compact/releases/tag/v0.4.1) in [AkkunYo/newapi-compact](https://github.com/AkkunYo/newapi-compact)<br>
+2. ✌️ Released [自动 Responses v0.1.0](https://github.com/AkkunYo/newapi-responses/releases/tag/v0.1.0) in [AkkunYo/newapi-responses](https://github.com/AkkunYo/newapi-responses)<br>
+3. ✌️ Released [Auto Compact v0.4.0](https://github.com/AkkunYo/newapi-compact/releases/tag/v0.4.0) in [AkkunYo/newapi-compact](https://github.com/AkkunYo/newapi-compact)<br>
+4. ✌️ Released [v0.3.0 · 长对话自动压缩](https://github.com/AkkunYo/newapi-compact/releases/tag/v0.3.0) in [AkkunYo/newapi-compact](https://github.com/AkkunYo/newapi-compact)<br>
+5. ✌️ Released [v0.2.2](https://github.com/AkkunYo/newapi-compact/releases/tag/v0.2.2) in [AkkunYo/newapi-compact](https://github.com/AkkunYo/newapi-compact)<br>
 <!--RECENT_ACTIVITY:end-->
 
 ## 📫 联系方式
