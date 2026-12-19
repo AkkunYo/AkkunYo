@@ -98,11 +98,11 @@
 ## 📝 最近动态
 
 <!--RECENT_ACTIVITY:start-->
-1. ⭐ Starred [gamedev-skills/awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills)<br>
-2. ⭐ Starred [AoharuCat/Closure](https://github.com/AoharuCat/Closure)<br>
-3. ✌️ Released [Auto Compact v0.5.0](https://github.com/AkkunYo/newapi-compact/releases/tag/v0.5.0) in [AkkunYo/newapi-compact](https://github.com/AkkunYo/newapi-compact)<br>
-4. ✌️ Released [Auto Compact v0.4.2](https://github.com/AkkunYo/newapi-compact/releases/tag/v0.4.2) in [AkkunYo/newapi-compact](https://github.com/AkkunYo/newapi-compact)<br>
-5. ✌️ Released [自动压缩 v0.4.1](https://github.com/AkkunYo/newapi-compact/releases/tag/v0.4.1) in [AkkunYo/newapi-compact](https://github.com/AkkunYo/newapi-compact)<br>
+1. ✔️ Closed issue [#1](https://github.com/AkkunYo/kiro4cpa-plugin/issues/1) in [AkkunYo/kiro4cpa-plugin](https://github.com/AkkunYo/kiro4cpa-plugin)<br>
+2. ✔️ Closed issue [#6](https://github.com/AkkunYo/kiro4cpa-plugin/issues/6) in [AkkunYo/kiro4cpa-plugin](https://github.com/AkkunYo/kiro4cpa-plugin)<br>
+3. ✔️ Closed issue [#5](https://github.com/AkkunYo/kiro4cpa-plugin/issues/5) in [AkkunYo/kiro4cpa-plugin](https://github.com/AkkunYo/kiro4cpa-plugin)<br>
+4. ✔️ Closed issue [#2](https://github.com/AkkunYo/kiro4cpa-plugin/issues/2) in [AkkunYo/kiro4cpa-plugin](https://github.com/AkkunYo/kiro4cpa-plugin)<br>
+5. ✔️ Closed issue [#4](https://github.com/AkkunYo/kiro4cpa-plugin/issues/4) in [AkkunYo/kiro4cpa-plugin](https://github.com/AkkunYo/kiro4cpa-plugin)<br>
 <!--RECENT_ACTIVITY:end-->
 
 ## 📫 联系方式
