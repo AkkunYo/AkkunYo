@@ -98,11 +98,11 @@
 ## 📝 最近动态
 
 <!--RECENT_ACTIVITY:start-->
-1. ✔️ Closed issue [#1](https://github.com/AkkunYo/kiro4cpa-plugin/issues/1) in [AkkunYo/kiro4cpa-plugin](https://github.com/AkkunYo/kiro4cpa-plugin)<br>
-2. ✔️ Closed issue [#6](https://github.com/AkkunYo/kiro4cpa-plugin/issues/6) in [AkkunYo/kiro4cpa-plugin](https://github.com/AkkunYo/kiro4cpa-plugin)<br>
-3. ✔️ Closed issue [#5](https://github.com/AkkunYo/kiro4cpa-plugin/issues/5) in [AkkunYo/kiro4cpa-plugin](https://github.com/AkkunYo/kiro4cpa-plugin)<br>
-4. ✔️ Closed issue [#2](https://github.com/AkkunYo/kiro4cpa-plugin/issues/2) in [AkkunYo/kiro4cpa-plugin](https://github.com/AkkunYo/kiro4cpa-plugin)<br>
-5. ✔️ Closed issue [#4](https://github.com/AkkunYo/kiro4cpa-plugin/issues/4) in [AkkunYo/kiro4cpa-plugin](https://github.com/AkkunYo/kiro4cpa-plugin)<br>
+1. ✌️ Released [v1.0.19](https://github.com/AkkunYo/kiro4cpa-plugin/releases/tag/v1.0.19) in [AkkunYo/kiro4cpa-plugin](https://github.com/AkkunYo/kiro4cpa-plugin)<br>
+2. ✔️ Closed issue [#1](https://github.com/AkkunYo/kiro4cpa-plugin/issues/1) in [AkkunYo/kiro4cpa-plugin](https://github.com/AkkunYo/kiro4cpa-plugin)<br>
+3. ✔️ Closed issue [#6](https://github.com/AkkunYo/kiro4cpa-plugin/issues/6) in [AkkunYo/kiro4cpa-plugin](https://github.com/AkkunYo/kiro4cpa-plugin)<br>
+4. ✔️ Closed issue [#5](https://github.com/AkkunYo/kiro4cpa-plugin/issues/5) in [AkkunYo/kiro4cpa-plugin](https://github.com/AkkunYo/kiro4cpa-plugin)<br>
+5. ✔️ Closed issue [#2](https://github.com/AkkunYo/kiro4cpa-plugin/issues/2) in [AkkunYo/kiro4cpa-plugin](https://github.com/AkkunYo/kiro4cpa-plugin)<br>
 <!--RECENT_ACTIVITY:end-->
 
 ## 📫 联系方式
