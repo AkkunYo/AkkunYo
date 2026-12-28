@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="44" viewBox="0 0 520 44" role="img" aria-labelledby="title">
+  <title id="title">Android 开发者 · 全栈探索者 · 开源爱好者</title>
+  <style>
+    text {
+      font: 600 22px system-ui, "PingFang SC", "Microsoft YaHei", sans-serif;
+      fill: #1378b8;
+    }
+    @media (prefers-color-scheme: dark) { text { fill: #64c0ff; } }
+    .message { opacity: 0; }
+    @media (prefers-reduced-motion: no-preference) {
+      .line { animation: type 15s steps(20, end) infinite; }
+      .thanks { animation-delay: 5s; }
+      .motto { animation-delay: 10s; }
+    }
+    @keyframes type {
+      0% { opacity: 1; clip-path: inset(0 100% 0 0); }
+      18%, 30% { opacity: 1; clip-path: inset(0); }
+      33.33%, 100% { opacity: 0; clip-path: inset(0); }
+    }
+  </style>
+  <g text-anchor="middle">
+    <text class="line" x="260" y="29">Android 开发者 · 全栈探索者 · 开源爱好者</text>
+    <text class="line message thanks" x="260" y="29">感谢访问我的 GitHub 主页！</text>
+    <text class="line message motto" x="260" y="29">永远保持好奇心，学习前沿新科技</text>
+  </g>
+</svg>

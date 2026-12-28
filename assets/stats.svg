@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="126" viewBox="0 0 720 126" role="img" aria-label="GitHub 统计">
+  <style>
+    text { font: 24px system-ui, sans-serif; text-anchor: middle; fill: #bfdbf3; }
+    .value { font-size: 36px; font-weight: 700; fill: #67c2ff; }
+  </style>
+  <rect width="720" height="126" rx="14" fill="#0d1c2e"/>
+  <path d="M180 24v78M360 24v78M540 24v78" stroke="#284969"/>
+  <text x="90" y="52" class="value">1,156</text>
+  <text x="90" y="95">累计贡献</text>
+  <text x="270" y="52" class="value">0 天</text>
+  <text x="270" y="95">当前连续</text>
+  <text x="450" y="52" class="value">121 天</text>
+  <text x="450" y="95">最长连续</text>
+  <text x="630" y="52" class="value">9</text>
+  <text x="630" y="95">关注者</text>
+</svg>

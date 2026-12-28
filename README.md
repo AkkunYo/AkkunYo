@@ -1,112 +1,59 @@
-<!-- 打字动画效果 - 第1幕简介，第2幕致谢，第3幕标语；用 + 连接空格，; 分隔每一幕 -->
-<div align="center">
+<h1 align="center">👋 你好，我是 AkkunYo</h1>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=2C9CDF&center=true&vCenter=true&width=600&lines=Android+开发者+%7C+全栈探索者+%7C+开源爱好者;感谢访问我的+GitHub+主页！;永远保持好奇心，学习前沿新科技)](https://git.io/typing-svg)
+<p align="center">
+  <img src="assets/intro.svg" alt="Android 开发者 · 全栈探索者 · 开源爱好者" width="520">
+</p>
 
-</div>
+## 🚀 精选开源项目
+
+**[kiro4cpa-plugin](https://github.com/AkkunYo/kiro4cpa-plugin)** · `Go` `CLIProxyAPI`<br>
+将 Kiro 接入 CLIProxyAPI v8，支持 Claude Messages 和 OpenAI Responses 等接口。
+
+**[HysteriaNode](https://github.com/AkkunYo/HysteriaNode)** · `Python` `GitHub Actions`<br>
+定时聚合多种协议的代理节点，分两阶段检查可用性，自动生成不同格式的订阅文件。
+
+**[newapi-compact](https://github.com/AkkunYo/newapi-compact)** · `JavaScript` `New API`<br>
+在网关本地精简长对话的历史消息和工具输出，无需额外调用模型。
+
+## 🛠️ 技术栈
+
+**移动开发**<br>
+![Android](assets/badges/android.svg) ![Kotlin](assets/badges/kotlin.svg) ![Java](assets/badges/java.svg)
+
+**其他语言**<br>
+![Go](assets/badges/go.svg) ![Python](assets/badges/python.svg) ![JavaScript](assets/badges/javascript.svg)
+
+**版本管理与构建**<br>
+![Git](assets/badges/git.svg) ![Gradle](assets/badges/gradle.svg) ![Docker](assets/badges/docker.svg)
+
+**开发工具**<br>
+![Android Studio](assets/badges/androidstudio.svg) ![VS Code](assets/badges/vscode.svg) ![Codex](assets/badges/codex.svg)
 
 ## 📊 GitHub 统计
 
-![Profile Views](https://komarev.com/ghpvc/?username=AkkunYo&style=flat-square&color=blueviolet)
-![GitHub followers](https://img.shields.io/github/followers/AkkunYo?style=flat-square&label=Followers&color=2C9CDF)
+![主页访问量](https://komarev.com/ghpvc/?username=AkkunYo&style=flat-square&color=2C9CDF&label=Profile+views)
 
-<br/>
+[![GitHub 贡献总数、当前和最长连续贡献天数、关注者人数](assets/stats.svg)](https://github.com/AkkunYo?tab=overview)
 
-<h3>🔥 我的贡献</h3>
-  <p>
-    <img src="https://streak-stats.demolab.com/?user=AkkunYo&theme=radical&hide_border=true&background=0D1117&stroke=2C9CDF&ring=2C9CDF&fire=2C9CDF&currStreakLabel=2C9CDF" alt="GitHub Streak" width="90%"/>
-  </p>
-
-<h3>📈 贡献图</h3>
-<!-- 蛇形图由 .github/workflows/snake.yml 自动生成 -->
-<picture style="display: inline-block;">
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AkkunYo/AkkunYo/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AkkunYo/AkkunYo/output/github-contribution-grid-snake.svg">
-  <img alt="github contribution grid snake" src="https://raw.githubusercontent.com/AkkunYo/AkkunYo/output/github-contribution-grid-snake.svg" width="90%">
+  <img src="https://raw.githubusercontent.com/AkkunYo/AkkunYo/output/github-contribution-grid-snake.svg" alt="以蛇形动画展示过去一年的 GitHub 贡献记录" width="100%">
 </picture>
-<br/>
-
-<h3>🚀 我的技术栈</h3>
-<table>
-  <tr>
-    <td align="center"><strong>分类</strong></td>
-    <td><strong>明细</strong></td>
-  </tr>
-  <tr>
-    <td align="center"><strong>开发语言</strong></td>
-    <td>
-      <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Shell-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white"/>
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-      <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white"/>
-    </td>
-  </tr>
-  <tr>
-    <td align="center"><strong>移动开发</strong></td>
-    <td>
-      <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white"/>
-    </td>
-  </tr>
-  <tr>
-    <td align="center"><strong>Web 框架</strong></td>
-    <td>
-      <img src="https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white"/>
-    </td>
-  </tr>
-  <tr>
-    <td align="center"><strong>数据库</strong></td>
-    <td>
-      <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white"/>
-    </td>
-  </tr>
-  <tr>
-    <td align="center"><strong>版本与部署</strong></td>
-    <td>
-      <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
-      <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Gradle-02303A?style=for-the-badge&logo=gradle&logoColor=white"/>
-    </td>
-  </tr>
-  <tr>
-    <td align="center"><strong>AI大模型</strong></td>
-    <td>
-      <img src="https://img.shields.io/badge/Claude-D97E74?style=for-the-badge&logo=anthropic&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Codex-412991?style=for-the-badge&logo=openai&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white"/>
-    </td>
-  </tr>
-  <tr>
-    <td align="center"><strong>开发工具</strong></td>
-    <td>
-      <!-- IDE & 编辑器 -->
-      <img src="https://img.shields.io/badge/IntelliJ_IDEA-000000.svg?style=for-the-badge&logo=intellij-idea&logoColor=white"/>
-      <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Cursor-FF6347?style=for-the-badge&logo=cursor&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Claude_Code-D97E74?style=for-the-badge&logo=anthropic&logoColor=white"/>
-    </td>
-  </tr>
-</table>
-<br/>
 
 ## 📝 最近动态
 
 <!--RECENT_ACTIVITY:start-->
-1. ✌️ Released [v1.0.19](https://github.com/AkkunYo/kiro4cpa-plugin/releases/tag/v1.0.19) in [AkkunYo/kiro4cpa-plugin](https://github.com/AkkunYo/kiro4cpa-plugin)<br>
-2. ✔️ Closed issue [#1](https://github.com/AkkunYo/kiro4cpa-plugin/issues/1) in [AkkunYo/kiro4cpa-plugin](https://github.com/AkkunYo/kiro4cpa-plugin)<br>
-3. ✔️ Closed issue [#6](https://github.com/AkkunYo/kiro4cpa-plugin/issues/6) in [AkkunYo/kiro4cpa-plugin](https://github.com/AkkunYo/kiro4cpa-plugin)<br>
-4. ✔️ Closed issue [#5](https://github.com/AkkunYo/kiro4cpa-plugin/issues/5) in [AkkunYo/kiro4cpa-plugin](https://github.com/AkkunYo/kiro4cpa-plugin)<br>
-5. ✔️ Closed issue [#2](https://github.com/AkkunYo/kiro4cpa-plugin/issues/2) in [AkkunYo/kiro4cpa-plugin](https://github.com/AkkunYo/kiro4cpa-plugin)<br>
+
+1. 在 [AkkunYo/kiro4cpa-plugin](https://github.com/AkkunYo/kiro4cpa-plugin) 发布了 [v1.0.19](https://github.com/AkkunYo/kiro4cpa-plugin/releases/tag/v1.0.19)
+2. 在 [AkkunYo/kiro4cpa-plugin](https://github.com/AkkunYo/kiro4cpa-plugin) 关闭了议题 [#1](https://github.com/AkkunYo/kiro4cpa-plugin/issues/1)
+3. 在 [AkkunYo/kiro4cpa-plugin](https://github.com/AkkunYo/kiro4cpa-plugin) 关闭了议题 [#6](https://github.com/AkkunYo/kiro4cpa-plugin/issues/6)
+4. 在 [AkkunYo/kiro4cpa-plugin](https://github.com/AkkunYo/kiro4cpa-plugin) 关闭了议题 [#5](https://github.com/AkkunYo/kiro4cpa-plugin/issues/5)
+5. 在 [AkkunYo/kiro4cpa-plugin](https://github.com/AkkunYo/kiro4cpa-plugin) 关闭了议题 [#2](https://github.com/AkkunYo/kiro4cpa-plugin/issues/2)
+
+<sub>最后更新于 2026-12-28 11:27（北京时间）</sub>
+
 <!--RECENT_ACTIVITY:end-->
 
 ## 📫 联系方式
 
-|                   📧 邮箱                   |             🌐 博客             |                💼 简历                |
-|:-----------------------------------------:|:-----------------------------:|:-----------------------------------:|
-| [admin@zkyml.com](mailto:admin@zkyml.com) | [我的博客](https://www.zkyml.com) | [在线简历](https://portfolio.zkyml.com) |
+[我的博客](https://www.zkyml.com) · [admin@zkyml.com](mailto:admin@zkyml.com) · [在线简历](https://portfolio.zkyml.com)

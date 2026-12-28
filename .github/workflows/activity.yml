@@ -1,29 +1,38 @@
-# 最近动态 - 将本文件复制到 AkkunYo/AkkunYo 仓库的 .github/workflows/ 目录
-# 参考: https://github.com/Readme-Workflows/recent-activity (支持 RECENT_ACTIVITY:start/:end 格式)
-
-name: 更新最近动态
+name: 更新主页动态和统计
 
 on:
-  # 每 30 分钟自动运行一次
   schedule:
-    - cron: "*/30 * * * *"
-  # 支持手动触发（该 action 仅支持 schedule / workflow_dispatch，不支持 push 触发）
+    - cron: "17 */6 * * *"
   workflow_dispatch:
 
+concurrency:
+  group: profile-activity
+  cancel-in-progress: false
+
 jobs:
-  build:
-    name: 更新 README 最近动态
+  update:
+    if: github.ref_name == github.event.repository.default_branch
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     permissions:
       contents: write
-
     steps:
-      - name: 检出仓库
-        uses: actions/checkout@v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          fetch-depth: 0
+          ref: ${{ github.event.repository.default_branch }}
 
-      - name: 更新 README 最近动态
-        uses: Readme-Workflows/recent-activity@v2.4.1
+      - name: 生成中文动态和统计卡
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_TOKEN: ${{ github.token }}
+        run: python3 .github/scripts/update_profile.py
+
+      - name: 仅在内容变化时提交
+        run: |
+          git add -- README.md assets/stats.svg
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "更新主页动态和统计"
+          git push origin HEAD
