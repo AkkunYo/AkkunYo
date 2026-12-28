@@ -5,9 +5,9 @@
   </style>
   <rect width="720" height="126" rx="14" fill="#0d1c2e"/>
   <path d="M180 24v78M360 24v78M540 24v78" stroke="#284969"/>
-  <text x="90" y="52" class="value">1,156</text>
+  <text x="90" y="52" class="value">1,158</text>
   <text x="90" y="95">累计贡献</text>
-  <text x="270" y="52" class="value">0 天</text>
+  <text x="270" y="52" class="value">1 天</text>
   <text x="270" y="95">当前连续</text>
   <text x="450" y="52" class="value">121 天</text>
   <text x="450" y="95">最长连续</text>
