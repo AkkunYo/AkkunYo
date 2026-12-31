@@ -7,7 +7,7 @@
   <path d="M180 24v78M360 24v78M540 24v78" stroke="#284969"/>
   <text x="90" y="52" class="value">1,160</text>
   <text x="90" y="95">累计贡献</text>
-  <text x="270" y="52" class="value">2 天</text>
+  <text x="270" y="52" class="value">0 天</text>
   <text x="270" y="95">当前连续</text>
   <text x="450" y="52" class="value">121 天</text>
   <text x="450" y="95">最长连续</text>
